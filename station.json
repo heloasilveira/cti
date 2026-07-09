@@ -1,0 +1,12 @@
+{
+  "color": "#FFF",
+  "background_color": "#685246",
+  "icons": [
+    {
+      "src": "profile.jpg",
+      "sizes": "any",
+      "type": "image/jpg"
+    }
+  ],
+  "name": "Divina Costa"
+}
